@@ -1,0 +1,21 @@
+apiVersion: 1
+
+datasources:
+  - name: DW Accidents
+    uid: dw-accidents
+    type: postgres
+    access: proxy
+    url: 127.0.0.1:5434
+    database: dw_accidents
+    user: postgres
+    isDefault: true
+    editable: true
+    jsonData:
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
+      maxOpenConns: 10
+      maxIdleConns: 2
+      connMaxLifetime: 14400
+    secureJsonData:
+      password: ""

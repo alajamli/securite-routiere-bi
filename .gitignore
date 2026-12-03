@@ -1,0 +1,23 @@
+# Données et binaires locaux
+tools/
+sources/
+logs/
+
+# Grafana portable : on garde conf/ et dashboards/
+grafana/bin/
+grafana/data/
+grafana/docs/
+grafana/npm-artifacts/
+grafana/public/
+grafana/storybook/
+grafana/tools/
+
+# Python
+__pycache__/
+*.pyc
+
+# Divers
+*.tmp
+Thumbs.db
+desktop.ini
+.env
